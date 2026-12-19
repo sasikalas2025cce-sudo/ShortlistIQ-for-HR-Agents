@@ -1,0 +1,16 @@
+ROHAN KULKARNI
+Backend Engineer II | Pune, India | rohan.kulkarni@example.com
+4 years experience in high-concurrency e-commerce backend systems.
+
+EXPERIENCE
+Backend Engineer II — CloudCart (2022–Present)
+- Scaled inventory reservation APIs using FastAPI, PostgreSQL, and Redis distributed locks to sustain 1.8M requests/day during flash sales.
+- Configured Kubernetes HPA autoscaling rules and Prometheus/Grafana dashboards with zero P0 incidents.
+- Maintained Docker Compose development environments and GitLab CI deployment pipelines.
+- Built a weekend hackathon Slack bot summarizing internal runbooks using OpenAI API (internal prototype only).
+
+Software Engineer — ShopBridge (2021–2022)
+- Developed Django REST payment APIs backed by PostgreSQL and Celery task queues.
+
+SKILLS
+Python, FastAPI, Django REST, PostgreSQL, Redis, Docker, Kubernetes, Prometheus, Grafana, CI/CD, REST APIs.

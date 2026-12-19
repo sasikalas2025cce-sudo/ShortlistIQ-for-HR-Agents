@@ -1,0 +1,18 @@
+AARAV MEHTA
+Senior Backend Engineer | Bengaluru, India | aarav.mehta@example.com
+6 years experience building high-throughput Python microservices & production LLM workflows.
+
+EXPERIENCE
+Senior Backend Engineer — PulseStack (2022–Present)
+- Architected async FastAPI gateway scaling from 400k to 2.4M daily requests at sub-180ms p95 latency.
+- Designed partitioned PostgreSQL tables and Redis Streams background worker queues with 99.96% uptime.
+- Shipped production customer-support AI agent using OpenAI GPT-4o & Claude Sonnet tool-calling with structured JSON guardrails, cutting token spend by 42%.
+- Built automated 350-case LLM eval harness blocking prompt regressions in CI; reduced hallucinations by 31%.
+- Implemented hybrid BM25 + Qdrant vector retrieval lifting answer recall by 27% and instrumented end-to-end OpenTelemetry traces.
+
+Backend Engineer — MetricFlow (2020–2022)
+- Modernized legacy Flask services into containerized Docker microservices with GitHub Actions CI/CD.
+- Collaborated on Kubernetes (EKS) Helm charts and Redis caching reducing database load by 55%.
+
+SKILLS
+Python, FastAPI, Flask, PostgreSQL, Redis, Docker, Qdrant, OpenTelemetry, Kubernetes (basic), LLM/RAG, OpenAI API, Eval Harnesses, CI/CD, Git.

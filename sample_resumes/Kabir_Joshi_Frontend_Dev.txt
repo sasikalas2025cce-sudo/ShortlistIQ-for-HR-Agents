@@ -1,0 +1,15 @@
+KABIR JOSHI
+Frontend Developer | Mumbai, India | kabir.joshi@example.com
+2 years experience crafting responsive web interfaces.
+
+EXPERIENCE
+Frontend Developer — PixelWave (2024–Present)
+- Built responsive analytics dashboards in Next.js, TypeScript, and Tailwind CSS consuming REST APIs.
+- Integrated Firebase Auth and Supabase client SDKs for user dashboards; deployed via Vercel.
+- Wrote a basic Dockerfile for local frontend preview containers.
+
+Side Project
+- Built a PDF Q&A chatbot following a LangChain YouTube tutorial using local notebooks.
+
+SKILLS
+JavaScript, TypeScript, React, Next.js, Tailwind CSS, HTML/CSS, REST API integration, Firebase, Docker (basic).
