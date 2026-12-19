@@ -1,6 +1,6 @@
 """HireSignal AI — End-to-End AI-Powered HR Recruitment Co-Pilot.
 
-Flask backend powered by Google Gemini (`google-genai`, `gemini-2.5-flash`)
+Flask backend powered by Google Gemini (`google-genai`, `gemini-3.5-flash-lite`)
 with structured JSON output, `pypdf` resume extraction, and an instant
 Hackathon Demo Mode that works even before an API key is configured.
 """
@@ -29,7 +29,7 @@ load_dotenv()
 BASE_DIR = Path(__file__).resolve().parent
 SAMPLE_RESUMES_DIR = BASE_DIR / "sample_resumes"
 
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.5-flash-lite"
 ALLOWED_EXTENSIONS = {".pdf", ".txt", ".md"}
 MAX_RESUME_CHARS = 14000
 MAX_JD_CHARS = 10000
@@ -175,7 +175,7 @@ def _strip_json_fences(raw_text: str) -> str:
 
 
 def call_gemini_structured(prompt: str, schema: type[BaseModel], system_instruction: str) -> dict[str, Any]:
-    """Call Gemini 2.5 Flash expecting a strict Pydantic JSON schema response."""
+    """Call Gemini 3.5 Flash Lite expecting a strict Pydantic JSON schema response."""
     client = get_genai_client()
     response = client.models.generate_content(
         model=MODEL_NAME,

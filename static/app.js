@@ -6,7 +6,7 @@
   const state = {
     activeTab: 'job-studio',
     geminiConfigured: false,
-    modelName: 'gemini-2.5-flash',
+    modelName: 'gemini-3.5-flash-lite',
     demoModeActive: false,
 
     // Job Studio state
@@ -252,7 +252,7 @@
       const res = await fetch('/api/status');
       const data = await res.json();
       state.geminiConfigured = !!data.gemini_configured;
-      state.modelName = data.model || 'gemini-2.5-flash';
+      state.modelName = data.model || 'gemini-3.5-flash-lite';
 
       if (state.geminiConfigured) {
         pill.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border border-emerald-200 bg-emerald-50 text-emerald-800';
@@ -307,7 +307,7 @@
       showBanner(
         state.geminiConfigured
           ? 'Demo Mode loaded with sample JD, rubric & 6 resumes. Your live Gemini key is active—feel free to upload real PDFs or generate fresh roles!'
-          : 'Demo Mode loaded! Everything works interactively right now. To screen your own PDF resumes with live Gemini 2.5 Flash, paste your key into .env and restart Flask.'
+          : 'Demo Mode loaded! Everything works interactively right now. To screen your own PDF resumes with live Gemini 3.5 Flash Lite, paste your key into .env and restart Flask.'
       );
       toast('Demo workspace ready! Explore Tabs 1, 2 & 3.', 'success');
       switchTab('screener');
@@ -384,7 +384,7 @@
       if (payload.notice) showBanner(payload.notice);
       toast(
         payload.source === 'gemini'
-          ? 'Job Studio generated with Gemini 2.5 Flash!'
+          ? 'Job Studio generated with Gemini 3.5 Flash Lite!'
           : 'Sample Job Studio preview generated.',
         'success'
       );

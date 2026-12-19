@@ -1,6 +1,6 @@
 # HireSignal AI — End-to-End HR Recruitment Co-Pilot
 
-An AI-powered recruiter workflow dashboard built with **Flask**, **Tailwind CSS (CDN)**, **Vanilla JS**, **`pypdf`**, and **Google Gemini (`gemini-2.5-flash`)** using strict structured JSON outputs.
+An AI-powered recruiter workflow dashboard built with **Flask**, **Tailwind CSS (CDN)**, **Vanilla JS**, **`pypdf`**, and **Google Gemini (`gemini-3.5-flash-lite`)** using strict structured JSON outputs.
 
 Instead of a basic resume classifier, **HireSignal AI** mirrors the real recruiter workflow across 3 connected tabs:
 
@@ -33,7 +33,7 @@ Open **http://127.0.0.1:5000** in your browser.
 
 ## Project Structure
 ```text
-├── app.py               # Flask backend, pypdf extractor & Gemini 2.5 Flash structured outputs
+├── app.py               # Flask backend, pypdf extractor & Gemini 3.5 Flash Lite structured outputs
 ├── requirements.txt     # Python dependencies
 ├── .env                 # Local Gemini API key (gitignored)
 ├── .env.example         # Template env file
